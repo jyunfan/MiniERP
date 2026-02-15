@@ -1,0 +1,54 @@
+{
+  "markets": [
+    {
+      "marketId": "M001",
+      "marketName": "台北市場",
+      "customers": [
+        {
+          "customerId": "C001",
+          "customerName": "大發超市",
+          "contact": "張經理",
+          "phone": "02-1234-5678",
+          "address": "台北市信義區信義路五段7號",
+          "notes": "週一配送"
+        },
+        {
+          "customerId": "C002",
+          "customerName": "美好食品行",
+          "contact": "李小姐",
+          "phone": "02-2345-6789",
+          "address": "台北市大安區忠孝東路四段100號",
+          "notes": "週三配送"
+        }
+      ]
+    },
+    {
+      "marketId": "M002",
+      "marketName": "桃園市場",
+      "customers": [
+        {
+          "customerId": "C003",
+          "customerName": "順利商行",
+          "contact": "王老闆",
+          "phone": "03-1234-5678",
+          "address": "桃園市桃園區中正路123號",
+          "notes": "週二配送"
+        }
+      ]
+    },
+    {
+      "marketId": "M003",
+      "marketName": "台中市場",
+      "customers": [
+        {
+          "customerId": "C004",
+          "customerName": "豐收食品店",
+          "contact": "陳先生",
+          "phone": "04-1234-5678",
+          "address": "台中市西屯區台灣大道三段99號",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

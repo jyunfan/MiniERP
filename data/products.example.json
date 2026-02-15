@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "productId": "P001",
+      "productName": "有機蘋果",
+      "purchaseCost": 95,
+      "currency": "TWD",
+      "supplier": "新鮮果園",
+      "unit": "公斤",
+      "description": "產地：梨山，甜度高，適合直接食用"
+    },
+    {
+      "productId": "P002",
+      "productName": "香蕉",
+      "purchaseCost": 70,
+      "currency": "TWD",
+      "supplier": "南部果菜批發",
+      "unit": "公斤",
+      "description": "產地：高雄旗山，香甜可口"
+    },
+    {
+      "productId": "P003",
+      "productName": "進口奇異果",
+      "purchaseCost": 160,
+      "currency": "TWD",
+      "supplier": "國際貿易行",
+      "unit": "公斤",
+      "description": "產地：紐西蘭，含豐富維生素C"
+    },
+    {
+      "productId": "P004",
+      "productName": "有機高麗菜",
+      "purchaseCost": 45,
+      "currency": "TWD",
+      "supplier": "有機農場",
+      "unit": "公斤",
+      "description": "無農藥栽培，新鮮直送"
+    },
+    {
+      "productId": "P005",
+      "productName": "甜椒",
+      "purchaseCost": 55,
+      "currency": "TWD",
+      "supplier": "蔬菜合作社",
+      "unit": "公斤",
+      "description": "紅黃綠三色混合，適合沙拉"
+    }
+  ]
+}

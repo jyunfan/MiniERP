@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>客戶資料管理系統 - 報表原型</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>客戶資料管理系統</h1>
+      <p class="subtitle">報表原型展示</p>
+    </header>
+
+    <main>
+      <div class="control-panel">
+        <div class="form-group">
+          <label for="market-select">選擇市場:</label>
+          <select id="market-select">
+            <option value="">-- 請選擇市場 --</option>
+          </select>
+        </div>
+
+        <div class="button-group">
+          <button id="btn-shipping-order" class="btn btn-primary" disabled>
+            生成出貨單
+          </button>
+          <button id="btn-summary-report" class="btn btn-secondary" disabled>
+            生成總數報表
+          </button>
+        </div>
+      </div>
+
+      <!-- 訂單輸入區域 -->
+      <section class="order-input-section">
+        <h2 class="section-title">訂單輸入</h2>
+
+        <!-- 訂單基本資訊 -->
+        <div class="order-info-panel">
+          <div class="form-group">
+            <label for="order-date">訂單日期:</label>
+            <input type="date" id="order-date" class="date-input" required>
+          </div>
+
+          <div class="form-group">
+            <label for="order-market-select">選擇市場:</label>
+            <select id="order-market-select">
+              <option value="">-- 請選擇市場 --</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="order-customer-select">選擇客戶:</label>
+            <select id="order-customer-select" disabled>
+              <option value="">-- 請先選擇市場 --</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 品項輸入表格容器 -->
+        <div id="order-items-container" class="order-items-container" style="display: none;">
+          <h3 class="subsection-title">訂單品項</h3>
+
+          <!-- 品項表格（動態生成，分組佈局） -->
+          <div id="order-items-grid" class="order-items-grid">
+            <!-- 動態生成多組品項表格 -->
+          </div>
+
+          <!-- 訂單總計 -->
+          <div class="order-total">
+            <span class="total-label">訂單總金額:</span>
+            <span id="order-total-amount" class="total-amount">NT$0</span>
+          </div>
+
+          <!-- 操作按鈕 -->
+          <div class="order-actions">
+            <button id="btn-save-order" class="btn btn-primary">儲存訂單</button>
+            <button id="btn-clear-order" class="btn btn-secondary">清空表單</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="loading" class="loading" style="display: none;">
+        載入中...
+      </div>
+
+      <div id="error-message" class="error" style="display: none;"></div>
+      <div id="success-message" class="success" style="display: none;"></div>
+    </main>
+  </div>
+
+  <!-- Modal for displaying reports -->
+  <div id="report-modal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title"></h2>
+        <button id="btn-close-modal" class="btn-close">&times;</button>
+      </div>
+      <div class="modal-body" id="report-content"></div>
+      <div class="modal-footer">
+        <button id="btn-print" class="btn btn-primary">列印報表</button>
+        <button id="btn-close" class="btn btn-secondary">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load scripts in order -->
+  <script src="js/constants.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data-manager.js"></script>
+  <script src="js/report-generator.js"></script>
+  <script src="js/order-manager.js"></script>
+  <script src="js/ui-controller.js"></script>
+</body>
+</html>

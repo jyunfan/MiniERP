@@ -1,0 +1,84 @@
+{
+  "pricing": [
+    {
+      "customerId": "C001",
+      "productId": "P001",
+      "sellingPrice": 120,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": "春節後價格"
+    },
+    {
+      "customerId": "C001",
+      "productId": "P002",
+      "sellingPrice": 85,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": ""
+    },
+    {
+      "customerId": "C001",
+      "productId": "P003",
+      "sellingPrice": 200,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": ""
+    },
+    {
+      "customerId": "C002",
+      "productId": "P001",
+      "sellingPrice": 115,
+      "currency": "TWD",
+      "effectiveDate": "2026-01-15",
+      "notes": "長期合作優惠價"
+    },
+    {
+      "customerId": "C002",
+      "productId": "P002",
+      "sellingPrice": 88,
+      "currency": "TWD",
+      "effectiveDate": "2026-01-15",
+      "notes": ""
+    },
+    {
+      "customerId": "C003",
+      "productId": "P001",
+      "sellingPrice": 125,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-10",
+      "notes": ""
+    },
+    {
+      "customerId": "C003",
+      "productId": "P003",
+      "sellingPrice": 195,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-10",
+      "notes": ""
+    },
+    {
+      "customerId": "C004",
+      "productId": "P001",
+      "sellingPrice": 118,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": ""
+    },
+    {
+      "customerId": "C004",
+      "productId": "P002",
+      "sellingPrice": 90,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": ""
+    },
+    {
+      "customerId": "C004",
+      "productId": "P003",
+      "sellingPrice": 205,
+      "currency": "TWD",
+      "effectiveDate": "2026-02-01",
+      "notes": ""
+    }
+  ]
+}
